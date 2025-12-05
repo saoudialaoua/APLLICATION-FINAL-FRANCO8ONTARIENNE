@@ -1,0 +1,29 @@
+name: apps_frocnco_ontarienne
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/images/page_de_garde.png
+  - assets/images/sign_up.png
+  - assets/images/page_dacceuil.png
+  - assets/images/histoire.png
+  - assets/images/personalites.png
+  - assets/images/gabrielle_roy.png
+  - assets/images/michel_bastarache.png
+  - assets/images/quiz_page.png
+
